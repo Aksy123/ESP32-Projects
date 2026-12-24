@@ -13,3 +13,5 @@ Publish `ON` or `OFF` through HiveMQ to control the LED. The LCD displays its cu
 
 ## Project Status
 Successfully tested in Wokwi.
+## Project Screenshot
+![MQTT LED Control](mqtt-led-control.png)
