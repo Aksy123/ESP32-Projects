@@ -1,17 +1,9 @@
 # ESP32-Projects
 
-1. # ESP32 MQTT LED Control
+#1.ESP32 MQTT LED Control
 
-A wireless LED control project using ESP32, MQTT and HiveMQ, simulated in Wokwi.
+In this project, I used ESP32, Wi-Fi and MQTT to control an LED wirelessly through HiveMQ. I used ON and OFF commands to control the LED, while the LCD displayed its current status. The project was simulated and tested in Wokwi.
 
-## Working
-Publish `ON` or `OFF` through HiveMQ to control the LED. The LCD displays its current status.
-
-## Project Files
-- `sketch.ino` – ESP32 source code.
-- `mqtt-led-control.png` – Working project screenshot.
-
-## Project Status
-Successfully tested in Wokwi.
-## Project Screenshot
 ![MQTT LED Control](mqtt-led-control.png)
+
+[View Source Code](sketch.ino)
