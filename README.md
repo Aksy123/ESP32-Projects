@@ -15,3 +15,11 @@ In this project, I used an ESP32 and a DHT22 sensor to measure temperature and h
 ![Temperature and Humidity Monitor](temperature-humidity-monitor.png)
 
 [View Source Code](temperature-humidity-monitor.ino)
+
+# 3. ESP32 Smart Water Level Monitor
+
+In this project, I used an ESP32 and an HC-SR04 ultrasonic sensor to measure the water level in a tank. The LCD displays the level as a percentage, and a buzzer sounds when it reaches 90% or more. I tested the project in Wokwi.
+
+![Water Level Monitor](water-level-monitor.png)
+
+[View Source Code](esp32-water-level-monitor.ino)
