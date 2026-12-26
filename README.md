@@ -6,7 +6,7 @@ In this project, I used ESP32, Wi-Fi and MQTT to control an LED wirelessly throu
 
 ![MQTT LED Control](mqtt-led-control.png)
 
-[View Source Code](sketch.ino)
+[View Source Code](esp32-mqtt-led-control.ino)
 
 # 2. ESP32 Temperature & Humidity Monitor
 
