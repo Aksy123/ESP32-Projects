@@ -42,3 +42,17 @@ The 16×2 I2C LCD displays both values. The buzzer sounds when the simulated pH 
 
 [View Source Code](ph-temperature-monitoring.ino)
 
+# 6. Phase 3 – pH and TDS Monitoring
+
+This phase adds Total Dissolved Solids (TDS) monitoring to the Smart Water Quality Monitoring System in Wokwi.
+
+Two potentiometers simulate pH and TDS readings. A DS18B20 sensor provides temperature readings. The 16×2 I2C LCD alternates between two pages: pH and temperature on the first, and TDS on the second.
+
+A buzzer sounds when the simulated pH falls below 6.5 or rises above 8.5.
+
+The TDS value is simulated. Measuring TDS in water requires a calibrated TDS probe and module.
+
+![pH, Temperature and TDS Monitoring](ph-temperature-tds-monitoring.png)
+
+[View Source Code](ph-tds-monitoring.ino)
+
