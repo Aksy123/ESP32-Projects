@@ -52,7 +52,7 @@ A buzzer sounds when the simulated pH falls below 6.5 or rises above 8.5.
 
 The TDS value is simulated. Measuring TDS in water requires a calibrated TDS probe and module.
 
-![pH, Temperature and TDS Monitoring](ph-temperature-tds-monitoring.png)
+![pH, Temperature and TDS Monitoring](ph-tds-monitoring.png)
 
 [View Source Code](ph-tds-monitoring.ino)
 
