@@ -56,3 +56,21 @@ The TDS value is simulated. Measuring TDS in water requires a calibrated TDS pro
 
 [View Source Code](ph-tds-monitoring.ino)
 
+# 7. Phase 4 – Water Quality Monitoring
+
+This phase adds turbidity monitoring to the ESP32-based Smart Water Quality Monitoring System in Wokwi.
+
+Three potentiometers simulate pH, TDS and turbidity readings. A DS18B20 sensor provides temperature readings.
+
+The 16×2 I2C LCD alternates between two pages every two seconds:
+- Page 1: pH and temperature
+- Page 2: TDS and turbidity
+
+A buzzer sounds when the simulated pH falls below 6.5 or rises above 8.5.
+
+The pH, TDS and turbidity values are simulated. Real water testing requires calibrated sensors.
+
+![Water Quality Monitoring](water-quality-monitoring.png)
+
+[View Source Code](water-quality-monitoring.ino)
+
