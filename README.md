@@ -31,3 +31,14 @@ This phase of the Smart Water Quality Monitoring System simulates pH monitoring 
 ![pH Monitoring Circuit](ph-monitoring.png)
 
 [View Source Code](ph-monitoring.ino)
+
+#  5. Phase 2 – pH and Temperature Monitoring
+
+This phase adds temperature monitoring to the Smart Water Quality Monitoring System using an ESP32 in Wokwi. A potentiometer simulates pH readings, and a DS18B20 sensor provides temperature readings.
+
+The 16×2 I2C LCD displays both values. The buzzer sounds when the simulated pH falls below 6.5 or rises above 8.5.
+
+![pH and Temperature Monitoring](ph-temperature-monitoring.png)
+
+[View Source Code](ph-temperature-monitoring.ino)
+
