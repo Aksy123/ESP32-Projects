@@ -23,3 +23,11 @@ In this project, I used an ESP32 and an HC-SR04 ultrasonic sensor to measure the
 ![Water Level Monitor](water-level-monitor.png)
 
 [View Source Code](esp32-water-level-monitor.ino)
+
+# 4. Phase 1 – pH Monitoring System
+
+This phase of the Smart Water Quality Monitoring System simulates pH monitoring using an ESP32 and a potentiometer in Wokwi. The ESP32 reads the potentiometer’s analog signal and maps it to a pH value between 0 and 14. The 16×2 I2C LCD displays the value, and a buzzer sounds when the simulated pH falls below 6.5 or rises above 8.5.
+
+![pH Monitoring Circuit](ph-monitoring.png)
+
+[View Source Code](ph-monitoring.ino)
